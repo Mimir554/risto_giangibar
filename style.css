@@ -838,11 +838,7 @@ section {
     text-transform: none;
 }
 
-.order__intro h3 em {
-    color: var(--order-paper);
-    font-style: normal;
-    font-weight: 400;
-}
+
 
 .order__intro p {
     max-width: 62rem;
