@@ -770,3 +770,145 @@ section {
         font-size: 7rem;
     }
 }
+
+/* Modern reservation section */
+.order {
+    background: #f4f1eb;
+    position: relative;
+    overflow: hidden;
+}
+
+.order .heading {
+    margin-bottom: 3.5rem;
+}
+
+.order .heading span {
+    display: inline-block;
+    margin-bottom: .6rem;
+    color: var(--peru);
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: .18rem;
+    text-transform: uppercase;
+}
+
+.order .heading h3 {
+    color: var(--black);
+    font-size: clamp(3.2rem, 4vw, 4.8rem);
+}
+
+.order form {
+    max-width: 112rem;
+    margin: 0 auto;
+    padding: clamp(2rem, 4vw, 4.5rem);
+    background: var(--white);
+    border: 1px solid rgba(34, 34, 34, .06);
+    border-radius: 2rem;
+    box-shadow: 0 2rem 6rem rgba(34, 34, 34, .09);
+}
+
+.order form .box-container {
+    align-items: flex-start;
+    gap: 3rem;
+}
+
+.order form .box-container .box {
+    min-width: 0;
+    flex: 1 1 35rem;
+}
+
+.order form .box-container .box .inputBox {
+    margin-bottom: 1.2rem;
+}
+
+.order form .box-container .box .inputBox span {
+    display: block;
+    margin-bottom: .7rem;
+    color: #45413c;
+    font-size: 1.55rem;
+    font-weight: 600;
+}
+
+.order form .box-container .box .inputBox input,
+.order form .box-container .box .inputBox textarea {
+    width: 100%;
+    margin: 0;
+    padding: 1.35rem 1.5rem;
+    color: var(--black);
+    background: #faf9f7;
+    border: 1px solid #e8e3dc;
+    border-radius: 1rem;
+    font-size: 1.6rem;
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.order form .box-container .box .inputBox input:hover,
+.order form .box-container .box .inputBox textarea:hover {
+    border-color: #d3b38f;
+}
+
+.order form .box-container .box .inputBox input:focus,
+.order form .box-container .box .inputBox textarea:focus {
+    color: var(--black);
+    background: var(--white);
+    border-color: var(--peru);
+    box-shadow: 0 0 0 .4rem rgba(205, 148, 82, .15);
+}
+
+.order form .box-container .box .inputBox input:focus::placeholder,
+.order form .box-container .box .inputBox textarea:focus::placeholder {
+    color: #999;
+}
+
+.order form .box-container .box .inputBox textarea {
+    min-height: 14rem;
+    height: 14rem;
+    resize: vertical;
+}
+
+.order form .box-container .box .inputBox .map {
+    display: block;
+    height: 25rem;
+    margin: 0;
+    border: 0 !important;
+    border-radius: 1.2rem;
+}
+
+.order form .btn {
+    margin-top: 1rem;
+    padding: 1.35rem 2.8rem;
+    border-radius: 999px;
+    font-size: 1.7rem;
+    font-weight: 600;
+    letter-spacing: .03rem;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.order form .btn:hover {
+    background: #b87936;
+    box-shadow: 0 1rem 2.5rem rgba(205, 148, 82, .3);
+    letter-spacing: .03rem;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+    .order form {
+        padding: 2rem;
+        border-radius: 1.5rem;
+    }
+    .order form .box-container {
+        gap: 1rem;
+    }
+    .order form .box-container .box .inputBox .map {
+        height: 22rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .order form .box-container .box .inputBox input,
+    .order form .box-container .box .inputBox textarea,
+    .order form .btn {
+        transition: none;
+    }
+}
