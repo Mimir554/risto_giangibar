@@ -839,7 +839,8 @@ section {
 }
 
 .order__intro h3 em {
-    color: #e6a17e;
+    color: var(--order-paper);
+    font-style: normal;
     font-weight: 400;
 }
 
