@@ -424,55 +424,69 @@
     <!-- order section starts  -->
 
     <section class="order" id="order">
-
-        <div class="heading">
-            <span>prenota ora</span>
-            <h3>prenota subito</h3>
+        <div class="order__intro">
+            <span class="order__eyebrow"><i class="fas fa-utensils"></i> Un posto a tavola</span>
+            <h3>Il piacere di stare insieme,<br><em>comincia da qui.</em></h3>
+            <p>Una cena in compagnia, un pranzo in famiglia o solo un buon caffè. Raccontaci quando vuoi venire: ci prendiamo cura del resto.</p>
         </div>
 
-        <form action="">
-            <div class="box-container">
-                <div class="box">
-                    <div class="inputBox">
-                        <span>nome</span>
-                        <input type="text" placeholder="inserisci il nome">
-                    </div>
-                    <div class="inputBox">
-                        <span>nome del cibo</span>
-                        <input type="text" placeholder="nome del cibo">
-                    </div>
-                    <div class="inputBox">
-                        <span>dettagli della prenotazione</span>
-                        <input type="text" placeholder="specifiche del cibo">
-                    </div>
-                    <div class="inputBox">
-                        <span>il tuo indirizzo</span>
-                        <textarea name="" placeholder="aggiungi un indirizzo" id="" cols="30" rows="10"></textarea>
-                    </div>
+        <div class="order__layout">
+            <form class="order__form" action="">
+                <div class="order__form-heading">
+                    <span>LA TUA VISITA</span>
+                    <h4>Organizziamo il tuo tavolo</h4>
+                    <p>Compila i dettagli e prepareremo tutto per accoglierti.</p>
                 </div>
-                <div class="box">
-                    <div class="inputBox">
-                        <span>numero</span>
-                        <input type="number" placeholder="digita il tuo numero">
-                    </div>
-                    <div class="inputBox">
-                        <span>quantità</span>
-                        <input type="number" placeholder="inserisci la quantità">
-                    </div>
-                    <div class="inputBox">
-                        <span>per quando</span>
-                        <input type="datetime-local">
-                    </div>
-                    <div class="inputBox">
-                        <span>il nostro indirizzo</span>
-                        <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2906.445604342023!2d13.691574415768038!3d43.242081986934764!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13326d469d4308b1%3A0xc2ff3f583cda86cf!2sGiangi%20Bar!5e0!3m2!1sen!2sit!4v1643358936708!5m2!1sen!2sit"
-                            width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
-                    </div>
-                </div>
-            </div>
-            <input type="submit" value="prenota ora" class="btn">
-        </form>
 
+                <div class="order__fields">
+                    <label class="order__field">
+                        <span>Nome e cognome</span>
+                        <input type="text" placeholder="Come ti chiami?">
+                    </label>
+                    <label class="order__field">
+                        <span>Telefono</span>
+                        <input type="tel" placeholder="Il tuo numero">
+                    </label>
+                    <label class="order__field">
+                        <span>Giorno e ora</span>
+                        <input type="datetime-local">
+                    </label>
+                    <label class="order__field">
+                        <span>Numero di persone</span>
+                        <input type="number" min="1" placeholder="Quanti sarete?">
+                    </label>
+                    <label class="order__field order__field--wide">
+                        <span>Un dettaglio in più <small>(facoltativo)</small></span>
+                        <textarea placeholder="Seggiolone, allergie o richieste speciali..." rows="4"></textarea>
+                    </label>
+                </div>
+
+                <input type="submit" value="Invia la richiesta" class="order__submit">
+                <p class="order__note">La prenotazione sarà confermata dal nostro staff.</p>
+            </form>
+
+            <aside class="order__visit">
+                <div class="order__visit-copy">
+                    <span class="order__visit-label">RISTO · GIANGIBAR</span>
+                    <h4>Qui, il tempo<br>ha un altro sapore.</h4>
+                    <p>Ti aspettiamo a Sant’Elpidio a Mare, per una pausa fatta bene e senza fretta.</p>
+
+                    <div class="order__detail">
+                        <span class="order__detail-icon"><i class="far fa-clock"></i></span>
+                        <div><small>OGNI GIORNO</small><strong>06:00 – 22:00</strong></div>
+                    </div>
+                    <div class="order__detail">
+                        <span class="order__detail-icon"><i class="fas fa-map-marker-alt"></i></span>
+                        <div><small>CI TROVI A</small><strong>Sant’Elpidio a Mare, FM</strong></div>
+                    </div>
+                    <a class="order__phone" href="tel:+393314057709"><i class="fas fa-phone-alt"></i> +39 331 405 7709</a>
+                </div>
+
+                <div class="order__map">
+                    <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2906.445604342023!2d13.691574415768038!3d43.242081986934764!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13326d469d4308b1%3A0xc2ff3f583cda86cf!2sGiangi%20Bar!5e0!3m2!1sen!2sit!4v1643358936708!5m2!1sen!2sit" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" title="Mappa di GiangiBar"></iframe>
+                </div>
+            </aside>
+        </div>
     </section>
 
     <!-- order section ends -->
